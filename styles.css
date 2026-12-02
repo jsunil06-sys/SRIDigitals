@@ -194,6 +194,13 @@ h3 {
   width: 100%;
   height: auto;
 }
+.specialised-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.specialised-services .service { grid-column: auto; }
 
 .equipment { background: var(--light); }
 .equipment-inner, .process {
@@ -344,6 +351,7 @@ footer p { color: var(--muted); }
   }
   .detail-cta { align-items: flex-start; flex-direction: column; }
   .services { grid-template-columns: repeat(2, 1fr); }
+  .specialised-services { grid-template-columns: repeat(2, 1fr); }
   .service { grid-column: auto; }
   .hero-visual, .hero-visual img {
     min-height: 0;
@@ -367,4 +375,5 @@ footer p { color: var(--muted); }
   }
   nav { gap: .35rem 1rem; }
   .services { grid-template-columns: 1fr; }
+  .specialised-services { grid-template-columns: 1fr; }
 }
