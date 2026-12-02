@@ -201,6 +201,14 @@ h3 {
   margin-top: 1.5rem;
 }
 .specialised-services .service { grid-column: auto; }
+.detail-category-image {
+  display: block;
+  width: 100%;
+  max-height: 22rem;
+  margin: 1.25rem 0;
+  border-radius: .25rem;
+  object-fit: cover;
+}
 
 .equipment { background: var(--light); }
 .equipment-inner, .process {
